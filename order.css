@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #f9d976, #f39f86);
+}
+
+.logo-img{
+width:35px;
+margin-right:8px;
+}
+.form-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+h2 {
+  font-weight: bold;
+}
+
+.btn-main {
+  background: #ffb703;
+  border: none;
+  padding: 12px;
+  color: #000;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.btn-main:hover {
+  background: #fb8500;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .form-box {
+    padding: 20px;
+  }
+}
